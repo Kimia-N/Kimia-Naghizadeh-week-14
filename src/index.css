@@ -1,0 +1,77 @@
+:root {
+  --text: #1f2937;
+  --card: #ffffff;
+  --border: #d1d5db;
+  --muted: #4c4f54;
+  --hover: #f3f4f6;
+  --header-bg: rgba(243, 223, 182, 0.892);
+  --item-bg: rgba(175, 185, 240, 0.892);
+  --btn-soft: rgb(175, 185, 240);
+}
+
+[data-theme="dark"] {
+  --text: #f3f4f6;
+  --card: #1f2937;
+  --border: #374151;
+  --muted: #d1d5db;
+  --hover: #374151;
+  --header-bg: rgba(55, 48, 35, 0.92);
+  --item-bg: rgba(40, 45, 80, 0.92);
+  --btn-soft: rgb(70, 80, 130);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Vazirmatn", system-ui, sans-serif;
+  background: url(./Image_a28aefad8405d1a4.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: var(--text);
+  direction: rtl;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+input {
+  font-family: inherit;
+  outline: none;
+}
+
+button {
+  color: var(--text);
+}
+
+input {
+  background: var(--card);
+  color: var(--text);
+}
+
+[data-theme="dark"] .form-input.invalid {
+  background: #450a0a;
+}
+
+[data-theme="dark"] body {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url(./Image_a28aefad8405d1a4.jpeg);
+}

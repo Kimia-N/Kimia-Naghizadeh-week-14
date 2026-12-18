@@ -1,0 +1,41 @@
+.trash-list {
+  list-style: none;
+}
+
+.trash-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: var(--card);
+  padding: 12px 20px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.trash-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.trash-restore,
+.trash-remove {
+  padding: 6px 12px;
+}
+
+.trash-restore {
+  background: #15b44c;
+  color: #000000;
+}
+
+.trash-remove {
+  background: #eb5432;
+  color: #010007;
+}
+
+.trash-empty {
+  text-align: center;
+  color: var(--muted);
+}

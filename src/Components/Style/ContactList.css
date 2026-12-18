@@ -1,0 +1,91 @@
+.contact-list {
+  list-style: none;
+}
+
+.contact-item {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  background: var(--item-bg);
+  padding: 14px 20px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.07);
+  overflow-wrap: anywhere;
+}
+
+.contact-name {
+  font-weight: bold;
+}
+
+.contact-empty {
+  text-align: center;
+  color: var(--muted);
+}
+
+.contact-delete {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  background: #ffffff;
+  color: #155e0d;
+  padding: 4px 6px;
+}
+
+.contact-item.selecting {
+  grid-template-columns: auto repeat(4, minmax(0, 1fr));
+}
+
+.contact-item span {
+  text-align: center;
+}
+
+.contact-menu {
+  position: relative;
+}
+
+.contact-more {
+  width: 100%;
+  height: 34px;
+  padding: 5px;
+  background: var(--hover);
+  font-weight: bold;
+}
+
+.contact-dropdown {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  z-index: 5;
+  display: flex;
+  gap: 6px;
+  background: var(--card);
+  padding: 6px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.contact-edit,
+.contact-delete {
+  padding: 5px 12px;
+  height: 36px;
+}
+
+.contact-edit {
+  background: #f9db49;
+  color: #000000;
+}
+
+.contact-dropdown {
+  width: max-content;
+}
+
+.contact-edit,
+.contact-delete {
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: bold;
+}
